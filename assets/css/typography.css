@@ -7,7 +7,10 @@
   font-family: "Sprat";
   font-style: normal;
   font-weight: 400;
-  src: url("assets/fonts/Sprat-Regular.woff2") format("woff2");
+  font-display: swap;
+  src: url("../fonts/Sprat-Regular.woff2") format("woff2"),
+       url("../fonts/Sprat-Regular.woff") format("woff"),
+       url("../fonts/Sprat-Regular.otf") format("opentype");
 }
 
 
