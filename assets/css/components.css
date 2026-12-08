@@ -265,6 +265,22 @@
   pointer-events: none;
 }
 
+.section.crafts::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 100vw;
+  height: var(--crafts-border-height, 28px);
+  transform: translateX(-50%);
+  background: radial-gradient(
+      circle 28px at 28px 28px,
+      var(--theme-color-primary) 27px,
+      transparent 28px
+    ) 0 0 / 52px 28px repeat-x;
+  pointer-events: none;
+}
+
 .crafts {
   max-width: 1140px;
   margin-inline: auto;
@@ -661,6 +677,16 @@
 @media (max-width: 575.98px) {
   .section.crafts::before {
     border-top-width: 28px;
+  }
+
+  .section.crafts::after {
+    --crafts-border-height: 14px;
+    background-size: 26px 14px;
+    background-image: radial-gradient(
+      circle 14px at 14px 14px,
+      var(--theme-color-primary) 13px,
+      transparent 14px
+    );
   }
 
   .section.werte_desktop::after {
