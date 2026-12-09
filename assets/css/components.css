@@ -250,29 +250,6 @@
 
 /*** Crafts ***/
 
-.section.crafts {
-  position: relative;
-  z-index: 1;
-}
-
-.section.crafts::before {
-  content: "";
-  position: absolute;
-  top: -27px;
-  left: 50%;
-  width: 100vw;
-  height: 54px;
-  transform: translateX(-50%);
-  background: radial-gradient(circle at 50% 50%, var(--theme-color-primary) 0 27px, transparent 28px) 0 0 / 48px 54px repeat-x;
-  pointer-events: none;
-}
-
-/* Let the hero sit in front of the upper half of the scallops. */
-.section.hero_image {
-  position: relative;
-  z-index: 2;
-}
-
 .crafts {
   max-width: 1140px;
   margin-inline: auto;
@@ -578,23 +555,6 @@
 
 /*** Werte Desktop ***/
 
-.section.werte_desktop {
-  position: relative;
-  z-index: 1;
-}
-
-.section.werte_desktop::after {
-  content: "";
-  position: absolute;
-  bottom: -27px;
-  left: 50%;
-  width: 100vw;
-  height: 54px;
-  transform: translateX(-50%);
-  background: radial-gradient(circle at 50% 50%, var(--theme-color-primary) 0 27px, transparent 28px) 0 0 / 48px 54px repeat-x;
-  pointer-events: none;
-}
-
 .werte-desktop {
   width: 100%;
   max-width: 1440px;
@@ -669,20 +629,6 @@
 }
 
 @media (max-width: 575.98px) {
-  .section.crafts::before {
-    top: -14px;
-    height: 28px;
-    background-size: 25px 28px;
-    background-image: radial-gradient(circle at 50% 50%, var(--theme-color-primary) 0 14px, transparent 15px);
-  }
-
-  .section.werte_desktop::after {
-    bottom: -14px;
-    height: 28px;
-    background-size: 25px 28px;
-    background-image: radial-gradient(circle at 50% 50%, var(--theme-color-primary) 0 14px, transparent 15px);
-  }
-
   .werte-desktop {
     padding-inline: 16px;
   }
@@ -826,6 +772,8 @@
   width: 100vw;
   max-width: none;
   margin-left: calc(50% - 50vw);
+  margin-bottom: 54px;
+  position: relative;
   min-height: 560px;
   display: flex;
   align-items: center;
@@ -835,6 +783,21 @@
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
+}
+
+.hero-image::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  width: 100vw;
+  height: 54px;
+  transform: translateX(-50%);
+  background-image: radial-gradient(circle at 51px 54px, var(--theme-color-primary) 53px, transparent 54px);
+  background-position: 0 100%;
+  background-repeat: repeat-x;
+  background-size: 102px 108px;
+  pointer-events: none;
 }
 
 .hero-image__content {
