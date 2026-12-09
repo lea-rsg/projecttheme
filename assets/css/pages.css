@@ -22,6 +22,10 @@
   margin-block: -300px;
 }
 
+.craft-content-group > .section.werte_desktop {
+  margin-block: -80px;
+}
+
 #main > .section.hero_image {
   padding-top: 0 !important;
 }
