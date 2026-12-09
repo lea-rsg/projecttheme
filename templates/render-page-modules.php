@@ -12,7 +12,7 @@ $active_content_group = null;
 $content_group_layouts = [
   'craft-detail-content-group' => ['craft_detail'],
   'upcoming-content-group' => ['upcoming_tab'],
-  'picture-content-group' => ['picture_tab', 'weekly_craft_featured'],
+  'picture-content-group' => ['picture_tab', 'weekly_craft', 'weekly_craft_featured'],
   'mission-content-group' => ['panel_image_content_desktop', 'frame29', 'werte_desktop'],
 ];
 
