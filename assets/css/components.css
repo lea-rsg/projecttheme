@@ -252,17 +252,25 @@
 
 .section.crafts {
   position: relative;
+  z-index: 1;
 }
 
 .section.crafts::before {
   content: "";
   position: absolute;
-  top: 0;
+  top: -27px;
   left: 50%;
   width: 100vw;
+  height: 54px;
   transform: translateX(-50%);
-  border-top: 54px dotted var(--theme-color-primary);
+  background: radial-gradient(circle at 50% 50%, var(--theme-color-primary) 0 27px, transparent 28px) 0 0 / 48px 54px repeat-x;
   pointer-events: none;
+}
+
+/* Let the hero sit in front of the upper half of the scallops. */
+.section.hero_image {
+  position: relative;
+  z-index: 2;
 }
 
 .crafts {
@@ -572,16 +580,18 @@
 
 .section.werte_desktop {
   position: relative;
+  z-index: 1;
 }
 
 .section.werte_desktop::after {
   content: "";
   position: absolute;
-  bottom: 0;
+  bottom: -27px;
   left: 50%;
   width: 100vw;
+  height: 54px;
   transform: translateX(-50%);
-  border-bottom: 54px dotted var(--theme-color-primary);
+  background: radial-gradient(circle at 50% 50%, var(--theme-color-primary) 0 27px, transparent 28px) 0 0 / 48px 54px repeat-x;
   pointer-events: none;
 }
 
@@ -660,11 +670,17 @@
 
 @media (max-width: 575.98px) {
   .section.crafts::before {
-    border-top-width: 28px;
+    top: -14px;
+    height: 28px;
+    background-size: 25px 28px;
+    background-image: radial-gradient(circle at 50% 50%, var(--theme-color-primary) 0 14px, transparent 15px);
   }
 
   .section.werte_desktop::after {
-    border-bottom-width: 28px;
+    bottom: -14px;
+    height: 28px;
+    background-size: 25px 28px;
+    background-image: radial-gradient(circle at 50% 50%, var(--theme-color-primary) 0 14px, transparent 15px);
   }
 
   .werte-desktop {
