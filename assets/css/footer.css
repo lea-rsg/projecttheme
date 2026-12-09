@@ -30,9 +30,9 @@ footer .footer-content {
   width: 100%;
   max-width: none;
   margin: 0;
-  padding: 24px 64px;
+  padding: 24px 96px 32px;
   flex-direction: row;
-  gap: 32px;
+  gap: 0;
 }
 
 .footer-logo {
@@ -63,7 +63,7 @@ footer .footer-content {
   display: flex;
   align-items: center;
   justify-content: space-evenly;
-  gap: 24px;
+  gap: 0;
   padding: 0;
   margin: 0;
   list-style: none;
