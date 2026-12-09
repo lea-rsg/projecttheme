@@ -826,6 +826,7 @@
                             "rows_per_page": 20,
                             "button_label": "Add Row",
                             "collapsed": "",
+                            "acfe_repeater_stylised_button": 0,
                             "sub_fields": [
                                 {
                                     "key": "field_box_image",
@@ -915,8 +916,7 @@
                                     "return_format": "array",
                                     "parent_repeater": "field_boxes_items"
                                 }
-                            ],
-                            "acfe_repeater_stylised_button": 0
+                            ]
                         },
                         {
                             "key": "field_boxes_cols",
@@ -1057,6 +1057,7 @@
                             "rows_per_page": 20,
                             "button_label": "Add Row",
                             "collapsed": "",
+                            "acfe_repeater_stylised_button": 0,
                             "sub_fields": [
                                 {
                                     "key": "field_tab_title",
@@ -1100,8 +1101,7 @@
                                     "delay": 0,
                                     "parent_repeater": "field_tabs_items"
                                 }
-                            ],
-                            "acfe_repeater_stylised_button": 0
+                            ]
                         }
                     ],
                     "min": "",
@@ -1143,6 +1143,7 @@
                             "rows_per_page": 20,
                             "button_label": "Add Row",
                             "collapsed": "",
+                            "acfe_repeater_stylised_button": 0,
                             "sub_fields": [
                                 {
                                     "key": "field_acc_title",
@@ -1186,8 +1187,7 @@
                                     "delay": 0,
                                     "parent_repeater": "field_acc_items"
                                 }
-                            ],
-                            "acfe_repeater_stylised_button": 0
+                            ]
                         },
                         {
                             "key": "field_acc_first_open",
@@ -1518,7 +1518,8 @@
                                     "step": 1,
                                     "placeholder": "",
                                     "prepend": "",
-                                    "append": ""
+                                    "append": "",
+                                    "parent_repeater": "field_frame29_reviews"
                                 },
                                 {
                                     "key": "field_frame29_review_title",
@@ -1539,7 +1540,8 @@
                                     "allow_in_bindings": 0,
                                     "placeholder": "",
                                     "prepend": "",
-                                    "append": ""
+                                    "append": "",
+                                    "parent_repeater": "field_frame29_reviews"
                                 },
                                 {
                                     "key": "field_frame29_avatar",
@@ -1567,7 +1569,8 @@
                                     "max_size": "",
                                     "mime_types": "",
                                     "allow_in_bindings": 0,
-                                    "preview_size": "medium"
+                                    "preview_size": "medium",
+                                    "parent_repeater": "field_frame29_reviews"
                                 },
                                 {
                                     "key": "field_frame29_review_text",
@@ -1588,7 +1591,9 @@
                                     "rows": 4,
                                     "placeholder": "",
                                     "new_lines": "",
-                                    "allow_in_bindings": 0
+                                    "allow_in_bindings": 0,
+                                    "acfe_textarea_code": 0,
+                                    "parent_repeater": "field_frame29_reviews"
                                 },
                                 {
                                     "key": "field_frame29_author_name",
@@ -1609,7 +1614,8 @@
                                     "allow_in_bindings": 0,
                                     "placeholder": "",
                                     "prepend": "",
-                                    "append": ""
+                                    "append": "",
+                                    "parent_repeater": "field_frame29_reviews"
                                 },
                                 {
                                     "key": "field_frame29_review_date",
@@ -1630,7 +1636,8 @@
                                     "allow_in_bindings": 0,
                                     "placeholder": "",
                                     "prepend": "",
-                                    "append": ""
+                                    "append": "",
+                                    "parent_repeater": "field_frame29_reviews"
                                 }
                             ]
                         }
@@ -1703,7 +1710,8 @@
                                     "max_size": "",
                                     "mime_types": "",
                                     "allow_in_bindings": 0,
-                                    "preview_size": "medium"
+                                    "preview_size": "medium",
+                                    "parent_repeater": "field_crafts_cards"
                                 },
                                 {
                                     "key": "field_crafts_title",
@@ -1724,7 +1732,8 @@
                                     "allow_in_bindings": 0,
                                     "placeholder": "",
                                     "prepend": "",
-                                    "append": ""
+                                    "append": "",
+                                    "parent_repeater": "field_crafts_cards"
                                 },
                                 {
                                     "key": "field_crafts_link",
@@ -1741,7 +1750,8 @@
                                         "id": ""
                                     },
                                     "return_format": "array",
-                                    "allow_in_bindings": 0
+                                    "allow_in_bindings": 0,
+                                    "parent_repeater": "field_crafts_cards"
                                 },
                                 {
                                     "key": "field_crafts_text",
@@ -1762,144 +1772,11 @@
                                     "rows": 2,
                                     "placeholder": "",
                                     "new_lines": "",
-                                    "allow_in_bindings": 0
+                                    "allow_in_bindings": 0,
+                                    "acfe_textarea_code": 0,
+                                    "parent_repeater": "field_crafts_cards"
                                 }
                             ]
-                        }
-                    ],
-                    "min": "",
-                    "max": "",
-                    "acfe_flexible_category": [
-                        "Interaktive Elemente"
-                    ],
-                    "acfe_flexible_render_template": false,
-                    "acfe_flexible_render_style": false,
-                    "acfe_flexible_render_script": false,
-                    "acfe_flexible_thumbnail": false,
-                    "acfe_flexible_settings": false,
-                    "acfe_flexible_settings_size": false,
-                    "acfe_flexible_modal_edit_size": false
-                },
-                "layout_weekly_craft": {
-                    "key": "layout_weekly_craft",
-                    "name": "weekly_craft",
-                    "label": "Weekly Craft",
-                    "display": "block",
-                    "sub_fields": [
-                        {
-                            "key": "field_weekly_craft_title",
-                            "label": "Titel",
-                            "name": "title",
-                            "aria-label": "",
-                            "type": "text",
-                            "instructions": "",
-                            "required": 0,
-                            "conditional_logic": 0,
-                            "wrapper": {
-                                "width": "",
-                                "class": "",
-                                "id": ""
-                            },
-                            "default_value": "Our weekly craft",
-                            "maxlength": "",
-                            "allow_in_bindings": 0,
-                            "placeholder": "",
-                            "prepend": "",
-                            "append": ""
-                        },
-                        {
-                            "key": "field_weekly_craft_text",
-                            "label": "Text",
-                            "name": "text",
-                            "aria-label": "",
-                            "type": "textarea",
-                            "instructions": "",
-                            "required": 0,
-                            "conditional_logic": 0,
-                            "wrapper": {
-                                "width": "",
-                                "class": "",
-                                "id": ""
-                            },
-                            "default_value": "Join our weekly crafting sessions or get recommendations and craft at home!",
-                            "maxlength": "",
-                            "rows": 3,
-                            "placeholder": "",
-                            "new_lines": "",
-                            "allow_in_bindings": 0
-                        },
-                        {
-                            "key": "field_weekly_craft_cta",
-                            "label": "Button Link",
-                            "name": "cta",
-                            "aria-label": "",
-                            "type": "link",
-                            "instructions": "",
-                            "required": 0,
-                            "conditional_logic": 0,
-                            "wrapper": {
-                                "width": "50",
-                                "class": "",
-                                "id": ""
-                            },
-                            "return_format": "array",
-                            "allow_in_bindings": 0
-                        },
-                        {
-                            "key": "field_weekly_craft_icon_image",
-                            "label": "Button Icon (optional)",
-                            "name": "icon_image",
-                            "aria-label": "",
-                            "type": "image",
-                            "instructions": "Optional. Wenn leer, wird das Instagram-Icon aus dem Theme verwendet.",
-                            "required": 0,
-                            "conditional_logic": 0,
-                            "wrapper": {
-                                "width": "25",
-                                "class": "",
-                                "id": ""
-                            },
-                            "uploader": "",
-                            "return_format": "id",
-                            "library": "all",
-                            "acfe_thumbnail": 0,
-                            "min_width": "",
-                            "min_height": "",
-                            "min_size": "",
-                            "max_width": "",
-                            "max_height": "",
-                            "max_size": "",
-                            "mime_types": "",
-                            "allow_in_bindings": 0,
-                            "preview_size": "medium"
-                        },
-                        {
-                            "key": "field_weekly_craft_background_image",
-                            "label": "Hintergrundform (optional)",
-                            "name": "background_image",
-                            "aria-label": "",
-                            "type": "image",
-                            "instructions": "Optional. Wenn leer, wird die Standardform aus dem Theme verwendet.",
-                            "required": 0,
-                            "conditional_logic": 0,
-                            "wrapper": {
-                                "width": "25",
-                                "class": "",
-                                "id": ""
-                            },
-                            "uploader": "",
-                            "return_format": "id",
-                            "library": "all",
-                            "acfe_thumbnail": 0,
-                            "min_width": "",
-                            "min_height": "",
-                            "min_size": "",
-                            "max_width": "",
-                            "max_height": "",
-                            "max_size": "",
-                            "mime_types": "",
-                            "allow_in_bindings": 0,
-                            "preview_size": "medium"
                         }
                     ],
                     "min": "",
@@ -1961,7 +1838,8 @@
                             "rows": 4,
                             "placeholder": "",
                             "new_lines": "",
-                            "allow_in_bindings": 0
+                            "allow_in_bindings": 0,
+                            "acfe_textarea_code": 0
                         },
                         {
                             "key": "field_weekly_craft_featured_cta",
@@ -2053,7 +1931,7 @@
                 "layout_panel_image_content_desktop": {
                     "key": "layout_panel_image_content_desktop",
                     "name": "panel_image_content_desktop",
-                    "label": "Panel Image Content/Desktop",
+                    "label": "Panel Image Content\/Desktop",
                     "display": "block",
                     "sub_fields": [
                         {
@@ -2209,7 +2087,8 @@
                                     "allow_in_bindings": 0,
                                     "placeholder": "",
                                     "prepend": "",
-                                    "append": ""
+                                    "append": "",
+                                    "parent_repeater": "field_werte_desktop_values"
                                 },
                                 {
                                     "key": "field_werte_desktop_style",
@@ -2239,7 +2118,8 @@
                                     "create_options": 0,
                                     "save_options": 0,
                                     "allow_custom": 0,
-                                    "search_placeholder": ""
+                                    "search_placeholder": "",
+                                    "parent_repeater": "field_werte_desktop_values"
                                 },
                                 {
                                     "key": "field_werte_desktop_icon",
@@ -2263,7 +2143,7 @@
                                         "stitch": "Stitch",
                                         "sisterhood": "Sisterhood"
                                     },
-                                    "default_value": "",
+                                    "default_value": false,
                                     "return_format": "value",
                                     "multiple": 0,
                                     "allow_null": 1,
@@ -2273,7 +2153,8 @@
                                     "create_options": 0,
                                     "save_options": 0,
                                     "allow_custom": 0,
-                                    "search_placeholder": ""
+                                    "search_placeholder": "",
+                                    "parent_repeater": "field_werte_desktop_values"
                                 },
                                 {
                                     "key": "field_werte_desktop_icon_image",
@@ -2301,7 +2182,8 @@
                                     "max_size": "",
                                     "mime_types": "",
                                     "allow_in_bindings": 0,
-                                    "preview_size": "medium"
+                                    "preview_size": "medium",
+                                    "parent_repeater": "field_werte_desktop_values"
                                 }
                             ]
                         }
@@ -2444,7 +2326,8 @@
                                     "max_size": "",
                                     "mime_types": "",
                                     "allow_in_bindings": 0,
-                                    "preview_size": "medium"
+                                    "preview_size": "medium",
+                                    "parent_repeater": "field_community_overview_images"
                                 }
                             ]
                         }
@@ -2536,7 +2419,8 @@
                             "rows": 2,
                             "placeholder": "",
                             "new_lines": "",
-                            "allow_in_bindings": 0
+                            "allow_in_bindings": 0,
+                            "acfe_textarea_code": 0
                         },
                         {
                             "key": "field_hero_image_cta",
@@ -2666,7 +2550,8 @@
                                     "allow_in_bindings": 0,
                                     "placeholder": "",
                                     "prepend": "",
-                                    "append": ""
+                                    "append": "",
+                                    "parent_repeater": "field_craft_detail_needed"
                                 }
                             ]
                         },
@@ -2708,7 +2593,8 @@
                                         "id": ""
                                     },
                                     "return_format": "array",
-                                    "allow_in_bindings": 0
+                                    "allow_in_bindings": 0,
+                                    "parent_repeater": "field_craft_detail_stores"
                                 }
                             ]
                         }
@@ -2741,7 +2627,11 @@
                             "instructions": "",
                             "required": 0,
                             "conditional_logic": 0,
-                            "wrapper": { "width": "20", "class": "", "id": "" },
+                            "wrapper": {
+                                "width": "20",
+                                "class": "",
+                                "id": ""
+                            },
                             "default_value": "25.",
                             "maxlength": "",
                             "allow_in_bindings": 0,
@@ -2758,7 +2648,11 @@
                             "instructions": "",
                             "required": 0,
                             "conditional_logic": 0,
-                            "wrapper": { "width": "20", "class": "", "id": "" },
+                            "wrapper": {
+                                "width": "20",
+                                "class": "",
+                                "id": ""
+                            },
                             "default_value": "November",
                             "maxlength": "",
                             "allow_in_bindings": 0,
@@ -2775,8 +2669,12 @@
                             "instructions": "",
                             "required": 0,
                             "conditional_logic": 0,
-                            "wrapper": { "width": "20", "class": "", "id": "" },
-                            "default_value": "2026",
+                            "wrapper": {
+                                "width": "20",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": 2026,
                             "maxlength": "",
                             "allow_in_bindings": 0,
                             "placeholder": "",
@@ -2792,7 +2690,11 @@
                             "instructions": "",
                             "required": 0,
                             "conditional_logic": 0,
-                            "wrapper": { "width": "40", "class": "", "id": "" },
+                            "wrapper": {
+                                "width": "40",
+                                "class": "",
+                                "id": ""
+                            },
                             "uploader": "",
                             "return_format": "id",
                             "library": "all",
@@ -2816,7 +2718,11 @@
                             "instructions": "",
                             "required": 0,
                             "conditional_logic": 0,
-                            "wrapper": { "width": "50", "class": "", "id": "" },
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            },
                             "default_value": "Embroidery",
                             "maxlength": "",
                             "allow_in_bindings": 0,
@@ -2833,7 +2739,11 @@
                             "instructions": "",
                             "required": 0,
                             "conditional_logic": 0,
-                            "wrapper": { "width": "50", "class": "", "id": "" },
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            },
                             "default_value": "Kunsthauscafe",
                             "maxlength": "",
                             "allow_in_bindings": 0,
@@ -2850,7 +2760,11 @@
                             "instructions": "",
                             "required": 0,
                             "conditional_logic": 0,
-                            "wrapper": { "width": "50", "class": "", "id": "" },
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            },
                             "default_value": "",
                             "allow_in_bindings": 0,
                             "tabs": "all",
@@ -2867,7 +2781,11 @@
                             "instructions": "",
                             "required": 0,
                             "conditional_logic": 0,
-                            "wrapper": { "width": "50", "class": "", "id": "" },
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            },
                             "default_value": "",
                             "allow_in_bindings": 0,
                             "tabs": "all",
@@ -2878,7 +2796,9 @@
                     ],
                     "min": "",
                     "max": "",
-                    "acfe_flexible_category": ["Interaktive Elemente"],
+                    "acfe_flexible_category": [
+                        "Interaktive Elemente"
+                    ],
                     "acfe_flexible_render_template": false,
                     "acfe_flexible_render_style": false,
                     "acfe_flexible_render_script": false,
@@ -2975,5 +2895,5 @@
             "json"
         ]
     },
-    "modified": 1795522988
+    "modified": 1796823613
 }

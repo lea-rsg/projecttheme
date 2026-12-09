@@ -17,6 +17,11 @@
   padding-bottom: 0 !important;
 }
 
+.craft-content-group > .section.weekly_craft,
+.craft-content-group > .section.weekly_craft_featured {
+  margin-block: -300px;
+}
+
 #main > .section.hero_image {
   padding-top: 0 !important;
 }

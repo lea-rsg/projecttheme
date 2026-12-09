@@ -1,18 +1,19 @@
 <?php
 /**
  * Weekly Craft teaser
- * Felder: title, text, cta, icon_image (optional), background_image (optional)
+ * Felder: title, text, cta, button_icon, background_image (optional)
  */
 
 $title = get_sub_field('title') ?: __('Our weekly craft', 'projecttheme');
 $text  = get_sub_field('text') ?: __('Join our weekly crafting sessions or get recommendations and craft at home!', 'projecttheme');
 $cta   = get_sub_field('cta');
-$icon_id = (int) get_sub_field('icon_image');
+$button_icon = get_sub_field('button_icon') ?: 'none';
 $bg_id = (int) get_sub_field('background_image');
 
 $default_bg = get_template_directory_uri() . '/assets/images/weekly-craft-cloud.png';
-$default_icon = get_template_directory_uri() . '/assets/images/weekly-craft-featured/instagram.svg';
-$icon_url = $icon_id ? (wp_get_attachment_image_url($icon_id, 'full') ?: $default_icon) : $default_icon;
+$icon_url = $button_icon === 'instagram'
+  ? get_template_directory_uri() . '/assets/images/weekly-craft-featured/instagram.svg'
+  : '';
 
 if ($bg_id) {
   $bg_url = wp_get_attachment_image_url($bg_id, 'full') ?: $default_bg;
@@ -36,7 +37,9 @@ if ($bg_id) {
     $target = !empty($cta['target']) ? $cta['target'] : '_self';
     ?>
     <a class="weekly-craft__button" href="<?php echo esc_url($url); ?>" target="<?php echo esc_attr($target); ?>">
-      <img class="weekly-craft__button-icon" src="<?php echo esc_url($icon_url); ?>" alt="" width="16" height="16" loading="lazy" decoding="async">
+      <?php if ($icon_url): ?>
+        <img class="weekly-craft__button-icon" src="<?php echo esc_url($icon_url); ?>" alt="" width="16" height="16" loading="lazy" decoding="async">
+      <?php endif; ?>
       <?php echo esc_html($label); ?>
     </a>
   <?php endif; ?>
