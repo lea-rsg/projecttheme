@@ -455,34 +455,35 @@
   width: 100vw;
   max-width: none;
   margin-left: calc(50% - 50vw);
-  min-height: 760px;
-  padding: 80px 64px;
+  min-height: 591px;
+  aspect-ratio: 1102 / 591;
+  padding: 40px 64px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 47px;
+  gap: 21px;
   text-align: center;
   background-image: var(--weekly-craft-featured-bg);
   background-repeat: no-repeat;
   background-position: center;
-  background-size: contain;
+  background-size: 84.2% 95.8%;
 }
 
 .weekly-craft-featured__title {
   margin: 0;
   font-family: var(--theme-font-heading);
-  font-size: 72px;
-  line-height: 0.77;
-  letter-spacing: -0.03em;
+  font-size: 64px;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
   color: #f3f3f3;
 }
 
 .weekly-craft-featured__text {
   margin: 0;
-  max-width: 826px;
+  max-width: 526px;
   font-family: var(--theme-font-subtitle);
-  font-size: 48px;
+  font-size: 24px;
   line-height: 1.2;
   letter-spacing: -0.02em;
   color: #f3f3f3;
@@ -523,6 +524,7 @@
 @media (max-width: 991.98px) {
   .weekly-craft-featured {
     min-height: 580px;
+    aspect-ratio: auto;
     padding: 56px 32px;
     gap: 32px;
   }
@@ -538,18 +540,25 @@
 
 @media (max-width: 575.98px) {
   .weekly-craft-featured {
-    min-height: 420px;
-    padding: 32px 20px;
-    gap: 24px;
+    min-height: 332px;
+    padding: 21px 24px;
+    gap: 28px;
+    background-size: 284px 284px;
+    background-position: center 7px;
   }
 
   .weekly-craft-featured__title {
-    font-size: 34px;
-    line-height: 0.9;
+    width: 199px;
+    font-size: 32px;
+    line-height: 0.77;
+    letter-spacing: -0.03em;
   }
 
   .weekly-craft-featured__text {
-    font-size: 22px;
+    width: 197px;
+    font-size: 14px;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
   }
 }
 
