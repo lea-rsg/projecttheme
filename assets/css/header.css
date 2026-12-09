@@ -2,8 +2,7 @@
  * Header
  */
 #masthead {
-  background-color: var(--theme-color-secondary);
-  color: var(--theme-color-body);
+  background-color: #E6CDB0;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -22,38 +21,19 @@
   line-height: 0;
 }
 
-#masthead .site-branding > a {
-  position: relative;
-  display: block;
-  width: 54px;
-  height: 80px;
-}
-
 #masthead .social-link {
-  position: relative;
   width: 32px;
   height: 32px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  color: var(--theme-color-body);
+  color: var(--theme-color-secondary);
 }
 
 #masthead .social-icon {
   width: 100%;
   height: 100%;
   display: block;
-  opacity: 0;
-}
-
-#masthead .social-link::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background-color: var(--theme-color-body);
-  -webkit-mask: url("../images/header/instagram.svg") center / contain no-repeat;
-  mask: url("../images/header/instagram.svg") center / contain no-repeat;
-  pointer-events: none;
 }
 
 .site-title {
@@ -65,17 +45,6 @@
   width: 54px;
   max-width: 100%;
   height: auto;
-  opacity: 0;
-}
-
-#masthead .site-branding > a::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background-color: var(--theme-color-body);
-  -webkit-mask: url("../images/header/logo-ccg-1.svg") center / contain no-repeat;
-  mask: url("../images/header/logo-ccg-1.svg") center / contain no-repeat;
-  pointer-events: none;
 }
 
 @media (min-width: 767px) {
@@ -93,10 +62,5 @@
 
   .site-logo {
     width: 40px;
-  }
-
-  #masthead .site-branding > a {
-    width: 40px;
-    height: 59px;
   }
 }
