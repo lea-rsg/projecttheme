@@ -51,7 +51,7 @@
 .picture-content-group {
   gap: 16px;
   padding-top: 64px;
-  padding-bottom: 8px;
+  padding-bottom: 0;
 }
 
 .picture-content-group > .section.weekly_craft,

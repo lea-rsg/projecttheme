@@ -365,7 +365,7 @@
   justify-content: center;
   gap: 47px;
   text-align: center;
-  color: #f3f3f3;
+  color: #fbf0d6;
   background-image: var(--weekly-craft-bg);
   background-repeat: no-repeat;
   background-position: center;
@@ -378,7 +378,7 @@
   font-size: 72px;
   line-height: 0.77;
   letter-spacing: -0.03em;
-  color: #f3f3f3;
+  color: #fbf0d6;
 }
 
 .weekly-craft__text {
@@ -388,7 +388,7 @@
   font-size: 32px;
   font-weight: 700;
   line-height: 1.2;
-  color: #f3f3f3;
+  color: #fbf0d6;
 }
 
 .weekly-craft__button {
@@ -412,8 +412,9 @@
 
 .weekly-craft__button:hover,
 .weekly-craft__button:focus-visible {
-  background: #fff;
-  color: var(--theme-color-secondary);
+  background: var(--theme-color-secondary);
+  border-color: var(--theme-color-body);
+  color: var(--theme-color-body);
 }
 
 @media (max-width: 991.98px) {
@@ -486,7 +487,7 @@
   font-size: 24px;
   line-height: 1.2;
   letter-spacing: -0.02em;
-  color: #f3f3f3;
+  color: #fbf0d6;
 }
 
 .weekly-craft-featured__button {
