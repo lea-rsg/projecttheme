@@ -476,7 +476,7 @@
   font-size: 64px;
   line-height: 1.2;
   letter-spacing: -0.02em;
-  color: #f3f3f3;
+  color: #fbf0d6;
 }
 
 .weekly-craft-featured__text {
@@ -517,8 +517,14 @@
 
 .weekly-craft-featured__button:hover,
 .weekly-craft-featured__button:focus-visible {
-  background: #fff;
-  color: var(--theme-color-secondary);
+  background: #924316;
+  border-color: #fbf0d6;
+  color: #fbf0d6;
+}
+
+.weekly-craft-featured__button:hover .weekly-craft-featured__button-icon,
+.weekly-craft-featured__button:focus-visible .weekly-craft-featured__button-icon {
+  filter: brightness(0) saturate(100%) invert(95%) sepia(8%) saturate(468%) hue-rotate(328deg) brightness(103%) contrast(97%);
 }
 
 @media (max-width: 991.98px) {
