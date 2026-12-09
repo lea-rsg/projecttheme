@@ -17,6 +17,93 @@
   padding-bottom: 0 !important;
 }
 
+#main > .section.hero_image {
+  padding-top: 0 !important;
+}
+
 #main > .section.hero_image + .craft-content-group {
   margin-top: -48px;
+}
+
+/* Detail pages use one page-level rhythm instead of the default spacing on
+   every individual flexible-content section. */
+.craft-detail-content-group,
+.upcoming-content-group,
+.picture-content-group,
+.mission-content-group {
+  display: flex;
+  flex-direction: column;
+  padding-inline: 64px;
+}
+
+.craft-detail-content-group {
+  gap: 48px;
+  padding-block: 160px;
+}
+
+.upcoming-content-group {
+  gap: 12px;
+  padding-top: 96px;
+  padding-bottom: 160px;
+}
+
+.picture-content-group {
+  gap: 96px;
+  padding-top: 96px;
+  padding-bottom: 160px;
+}
+
+.mission-content-group {
+  gap: 32px;
+  padding-top: 64px;
+  padding-bottom: 96px;
+}
+
+.craft-detail-content-group > .section,
+.upcoming-content-group > .section,
+.picture-content-group > .section,
+.mission-content-group > .section {
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+.craft-detail-content-group > .section > .container-lg,
+.upcoming-content-group > .section > .container-lg,
+.picture-content-group > .section > .container-lg,
+.mission-content-group > .section > .container-lg {
+  width: 100%;
+  max-width: none;
+  padding-inline: 0;
+}
+
+@media (max-width: 767.98px) {
+  .craft-detail-content-group,
+  .upcoming-content-group,
+  .picture-content-group,
+  .mission-content-group {
+    padding-inline: 16px;
+  }
+
+  .craft-detail-content-group {
+    gap: 32px;
+    padding-block: 64px;
+  }
+
+  .upcoming-content-group {
+    gap: 24px;
+    padding-top: 48px;
+    padding-bottom: 96px;
+  }
+
+  .picture-content-group {
+    gap: 64px;
+    padding-top: 48px;
+    padding-bottom: 96px;
+  }
+
+  .mission-content-group {
+    gap: 32px;
+    padding-top: 48px;
+    padding-bottom: 64px;
+  }
 }

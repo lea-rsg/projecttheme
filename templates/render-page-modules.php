@@ -8,13 +8,39 @@ if (!function_exists('have_rows') || !have_rows('page_modules')) {
   return;
 }
 
-$craft_content_group_open = false;
+$active_content_group = null;
+$content_group_layouts = [
+  'craft-detail-content-group' => ['craft_detail'],
+  'upcoming-content-group' => ['upcoming_tab'],
+  'picture-content-group' => ['picture_tab', 'weekly_craft_featured'],
+  'mission-content-group' => ['panel_image_content_desktop', 'frame29', 'werte_desktop'],
+];
+
+$group_for_layout = static function ($layout) use ($content_group_layouts) {
+  foreach ($content_group_layouts as $group => $layouts) {
+    if (in_array($layout, $layouts, true)) return $group;
+  }
+  return null;
+};
 
 while (have_rows('page_modules')) : the_row();
+  $layout = get_row_layout();
 
-  if (get_row_layout() === 'crafts' && !$craft_content_group_open) {
-    echo '<div class="craft-content-group">';
-    $craft_content_group_open = true;
+  // The homepage craft group intentionally spans all modules through Werte.
+  if ($active_content_group && $active_content_group !== 'craft-content-group' && $group_for_layout($layout) !== $active_content_group) {
+    echo '</div><!-- .' . esc_attr($active_content_group) . ' -->';
+    $active_content_group = null;
+  }
+
+  if (!$active_content_group) {
+    if ($layout === 'crafts') {
+      $active_content_group = 'craft-content-group';
+    } else {
+      $active_content_group = $group_for_layout($layout);
+    }
+    if ($active_content_group) {
+      echo '<div class="' . esc_attr($active_content_group) . '">';
+    }
   }
 
   // Section-Optionen 
@@ -129,13 +155,13 @@ while (have_rows('page_modules')) : the_row();
     echo '</section>';
   }
 
-  if (get_row_layout() === 'werte_desktop' && $craft_content_group_open) {
+  if ($layout === 'werte_desktop' && $active_content_group === 'craft-content-group') {
     echo '</div><!-- .craft-content-group -->';
-    $craft_content_group_open = false;
+    $active_content_group = null;
   }
 
 endwhile;
 
-if ($craft_content_group_open) {
-  echo '</div><!-- .craft-content-group -->';
+if ($active_content_group) {
+  echo '</div><!-- .' . esc_attr($active_content_group) . ' -->';
 }
