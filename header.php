@@ -33,14 +33,48 @@
       </button>
       <div class="main-navigation-inner">
         <?php
-        wp_nav_menu(
-          array(
-            'theme_location'  => 'menu-main',
-            'menu_id'         => 'menu-main',
-            'menu_class'      => 'main-menu',
-            'container_class' => 'main-menu-container',
-          )
+        $main_menu_args = array(
+          'theme_location'  => 'menu-main',
+          'menu_id'         => 'menu-main',
+          'menu_class'      => 'main-menu',
+          'container_class' => 'main-menu-container',
+          'fallback_cb'     => false,
+          'echo'            => false,
         );
+        $main_menu_html = wp_nav_menu( $main_menu_args );
+
+        $home_url = untrailingslashit( home_url( '/' ) );
+        $locations = get_nav_menu_locations();
+        $menu_items = isset( $locations['menu-main'] )
+          ? wp_get_nav_menu_items( $locations['menu-main'] )
+          : array();
+        $has_home_link = false;
+
+        foreach ( (array) $menu_items as $menu_item ) {
+          if ( untrailingslashit( $menu_item->url ) === $home_url ) {
+            $has_home_link = true;
+            break;
+          }
+        }
+
+        if ( !$has_home_link ) {
+          $home_item = '<li class="menu-item menu-item-home"><a href="' . esc_url( home_url( '/' ) ) . '">' . esc_html__( 'Home', 'textdomaintomodify' ) . '</a></li>';
+
+          if ( $main_menu_html ) {
+            $main_menu_html = preg_replace_callback(
+              '/<ul\\b[^>]*>/i',
+              static function ( $matches ) use ( $home_item ) {
+                return $matches[0] . $home_item;
+              },
+              $main_menu_html,
+              1
+            );
+          } else {
+            $main_menu_html = '<div class="main-menu-container"><ul id="menu-main" class="main-menu">' . $home_item . '</ul></div>';
+          }
+        }
+
+        echo $main_menu_html; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
         ?>
 
         <a
