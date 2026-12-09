@@ -54,6 +54,11 @@
   padding-bottom: 96px;
 }
 
+.picture-content-group > .section.weekly_craft,
+.picture-content-group > .section.weekly_craft_featured {
+  margin-top: -88px;
+}
+
 .mission-content-group {
   gap: 32px;
   padding-top: 64px;
@@ -101,6 +106,11 @@
     gap: 16px;
     padding-top: 64px;
     padding-bottom: 96px;
+  }
+
+  .picture-content-group > .section.weekly_craft,
+  .picture-content-group > .section.weekly_craft_featured {
+    margin-top: 0;
   }
 
   .mission-content-group {
