@@ -819,7 +819,7 @@
   width: 100vw;
   max-width: none;
   margin-left: calc(50% - 50vw);
-  margin-bottom: 37px;
+  margin-bottom: 26px;
   position: relative;
   min-height: 560px;
   display: flex;
@@ -838,12 +838,12 @@
   top: 100%;
   left: 50%;
   width: 100vw;
-  height: 37px;
+  height: 26px;
   transform: translateX(-50%);
-  background-image: radial-gradient(circle at 36px 37px, var(--theme-color-primary) 36px, transparent 37px);
+  background-image: radial-gradient(circle at 25px 26px, var(--theme-color-primary) 25px, transparent 26px);
   background-position: 0 100%;
   background-repeat: repeat-x;
-  background-size: 72px 74px;
+  background-size: 50px 52px;
   pointer-events: none;
 }
 
