@@ -8,7 +8,14 @@ if (!function_exists('have_rows') || !have_rows('page_modules')) {
   return;
 }
 
+$craft_content_group_open = false;
+
 while (have_rows('page_modules')) : the_row();
+
+  if (get_row_layout() === 'crafts' && !$craft_content_group_open) {
+    echo '<div class="craft-content-group">';
+    $craft_content_group_open = true;
+  }
 
   // Section-Optionen 
   $opts = [
@@ -122,4 +129,13 @@ while (have_rows('page_modules')) : the_row();
     echo '</section>';
   }
 
+  if (get_row_layout() === 'werte_desktop' && $craft_content_group_open) {
+    echo '</div><!-- .craft-content-group -->';
+    $craft_content_group_open = false;
+  }
+
 endwhile;
+
+if ($craft_content_group_open) {
+  echo '</div><!-- .craft-content-group -->';
+}

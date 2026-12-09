@@ -575,7 +575,7 @@
   justify-content: space-between;
   max-width: 1212px;
   margin-inline: auto;
-  gap: 20px;
+  gap: 0;
   min-height: 42px;
 }
 
@@ -605,7 +605,7 @@
   flex: 0 0 auto;
   align-items: center;
   justify-content: center;
-  width: 64px;
+  width: auto;
   height: 40px;
 }
 
@@ -626,6 +626,7 @@
   .werte-desktop__row {
     flex-wrap: wrap;
     justify-content: center;
+    gap: 20px;
   }
 
   .werte-desktop__label--folk {
@@ -655,7 +656,7 @@
   }
 
   .werte-desktop__icon {
-    width: 48px;
+    width: auto;
   }
 }
 
