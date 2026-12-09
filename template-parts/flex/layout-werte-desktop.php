@@ -51,7 +51,7 @@ $icon_files = [
         $icon_url = get_template_directory_uri() . '/assets/images/werte/' . $icon_files[$icon_key];
         ?>
         <span class="werte-desktop__icon">
-          <img class="werte-desktop__icon-image" src="<?php echo esc_url($icon_url); ?>" width="64" height="40" alt="" loading="lazy" decoding="async">
+          <img class="werte-desktop__icon-image" src="<?php echo esc_url($icon_url); ?>" alt="" loading="lazy" decoding="async">
         </span>
       <?php endif;
     endforeach; ?>
