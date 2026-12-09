@@ -3,11 +3,8 @@
 
   <footer id="colophon" class="site-footer">
     <div class="footer-content container-lg">
-      <div class="footer-logo">
-        <img
-          src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/header/logo-ccg-1.svg' ); ?>"
-          alt="<?php esc_attr_e( 'Craft Club Graz', 'textdomaintomodify' ); ?>"
-        >
+      <div class="footer-logo" role="img" aria-label="<?php esc_attr_e( 'Craft Club Graz', 'textdomaintomodify' ); ?>">
+        <span class="footer-logo__icon" aria-hidden="true"></span>
       </div>
       <nav class="footer-navigation" aria-label="<?php esc_attr_e( 'Footer', 'textdomaintomodify' ); ?>">
         <?php
@@ -27,12 +24,7 @@
         rel="noopener noreferrer"
         aria-label="Instagram"
       >
-        <img
-          src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/header/instagram.svg' ); ?>"
-          alt=""
-          width="32"
-          height="32"
-        >
+        <span class="footer-instagram__icon" aria-hidden="true"></span>
       </a>
     </div>
   </footer><!-- #colophon -->
