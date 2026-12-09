@@ -555,17 +555,26 @@
 
 /*** Werte Desktop ***/
 
+.section.werte_desktop > .container-lg {
+  width: 100%;
+  max-width: none;
+  padding-right: 0;
+  padding-left: 0;
+}
+
 .werte-desktop {
   width: 100%;
-  max-width: 1440px;
-  margin-inline: auto;
-  padding-inline: 120px;
+  max-width: none;
+  margin: 0;
+  padding-inline: 0;
 }
 
 .werte-desktop__row {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  max-width: 1212px;
+  margin-inline: auto;
   gap: 20px;
   min-height: 42px;
 }
