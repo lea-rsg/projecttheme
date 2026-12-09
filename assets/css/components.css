@@ -1046,13 +1046,14 @@
 /*** Upcoming Tab ***/
 
 .upcoming-tab {
-  max-width: 1296px;
-  margin-inline: auto;
+  width: 100%;
+  max-width: none;
+  margin: 0;
   display: grid;
   grid-template-columns: 198px 484px minmax(300px, 1fr);
   align-items: start;
   gap: 24px;
-  padding: 48px 64px 48px 24px;
+  padding: 16px 64px;
   color: var(--theme-color-secondary);
 }
 

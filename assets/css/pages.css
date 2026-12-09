@@ -38,13 +38,14 @@
 
 .craft-detail-content-group {
   gap: 48px;
-  padding-block: 160px;
+  padding: 64px 96px 96px;
 }
 
 .upcoming-content-group {
   gap: 12px;
-  padding-top: 96px;
-  padding-bottom: 160px;
+  padding-top: 64px;
+  padding-bottom: 96px;
+  padding-inline: 0;
 }
 
 .picture-content-group {
@@ -86,13 +87,14 @@
 
   .craft-detail-content-group {
     gap: 32px;
-    padding-block: 64px;
+    padding: 48px 16px 64px;
   }
 
   .upcoming-content-group {
     gap: 24px;
     padding-top: 48px;
     padding-bottom: 96px;
+    padding-inline: 0;
   }
 
   .picture-content-group {
