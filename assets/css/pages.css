@@ -69,8 +69,8 @@
 }
 
 .mission-content-group {
-  gap: 32px;
-  padding-top: 64px;
+  gap: 52px;
+  padding-top: 44px;
   padding-bottom: 96px;
 }
 
@@ -123,8 +123,8 @@
   }
 
   .mission-content-group {
-    gap: 32px;
-    padding-top: 48px;
+    gap: 52px;
+    padding-top: 28px;
     padding-bottom: 64px;
   }
 }

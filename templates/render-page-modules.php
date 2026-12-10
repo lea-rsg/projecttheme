@@ -146,6 +146,9 @@ while (have_rows('page_modules')) : the_row();
 
     case 'picture_tab':
       get_template_part('template-parts/flex/layout', 'picture-tab'); break;
+
+    case 'signup_form':
+      get_template_part('template-parts/flex/layout', 'signup-form'); break;
   }
 
   if (function_exists('section_close')) {

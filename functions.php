@@ -28,6 +28,10 @@ include( 'configure/shortcodes.php' );
 
 include( 'configure/acf.php' );
 
+// ABOUT US SIGNUP FORM
+
+include( 'configure/signup-form.php' );
+
 // PLUGIN SETUP
 
 include( 'configure/plugins.php' );

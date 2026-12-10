@@ -35,7 +35,7 @@
 }
 
 #site-navigation .main-menu li a {
-  color: var(--theme-color-secondary);
+  color: var(--theme-color-body);
   font-family: var(--theme-font-subtitle);
   font-size: 16px;
   line-height: 1.2;
@@ -45,7 +45,7 @@
 
 #site-navigation .main-menu li a:hover,
 #menu-footer li a:hover {
-  color: var(--theme-color-secondary);
+  color: var(--theme-color-body);
   opacity: 0.8;
   transition: color 0.4s ease-in-out;
 }
@@ -96,7 +96,8 @@
     position: fixed;
     top: 0;
     left: 0;
-    background: white;
+    background: var(--theme-color-secondary);
+    color: var(--theme-color-body);
   }
 
   .menu-toggle {
