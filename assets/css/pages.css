@@ -4,6 +4,16 @@
  * Add page-specific theme styles here.
  */
 
+.legal-policy-page__title {
+  color: #924316;
+  font-family: var(--theme-font-subtitle);
+  font-weight: 400;
+}
+
+.legal-policy-page__content {
+  color: #303030;
+}
+
 .craft-content-group {
   display: flex;
   flex-direction: column;
