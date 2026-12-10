@@ -53,6 +53,11 @@ while (have_rows('page_modules')) : the_row();
     'show_on'    => get_sub_field('show-on') ?: 'everywhere',
   ];
 
+  if ($layout === 'text_full_screen') {
+    $opts['container'] = 'none';
+    $opts['padding_y'] = 'py-0';
+  }
+
   // Öffne Section-Hülle nur, wenn Helper existieren – sonst simple Wrapper
   if (function_exists('section_open')) {
     section_open($opts);
@@ -71,6 +76,9 @@ while (have_rows('page_modules')) : the_row();
 
     case 'text_1col':
       get_template_part('template-parts/flex/layout', 'text-1col'); break;
+
+    case 'text_full_screen':
+      get_template_part('template-parts/flex/layout', 'text-full-screen'); break;
 
     case 'text_2col':
       get_template_part('template-parts/flex/layout', 'text-2col'); break;
