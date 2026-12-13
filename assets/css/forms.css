@@ -101,6 +101,12 @@
   color: #a32121;
 }
 
+@media (max-width: 991.98px) {
+  .about-signup__inner {
+    max-width: 484px;
+  }
+}
+
 @media (max-width: 767.98px) {
   .about-signup__inner,
   .about-signup__form {

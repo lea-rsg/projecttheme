@@ -29,8 +29,10 @@ $image_url = $image_id ? (wp_get_attachment_image_url($image_id, 'large') ?: $de
   </div>
 
   <div class="upcoming-tab__content">
-    <?php if ($title): ?><h2 class="upcoming-tab__title"><?php echo esc_html($title); ?></h2><?php endif; ?>
-    <?php if ($location): ?><p class="upcoming-tab__location"><?php echo esc_html($location); ?></p><?php endif; ?>
+    <div class="upcoming-tab__heading">
+      <?php if ($title): ?><h2 class="upcoming-tab__title"><?php echo esc_html($title); ?></h2><?php endif; ?>
+      <?php if ($location): ?><p class="upcoming-tab__location"><?php echo esc_html($location); ?></p><?php endif; ?>
+    </div>
 
     <?php if ($intro): ?><div class="upcoming-tab__text rte"><?php echo wp_kses_post($intro); ?></div><?php endif; ?>
     <?php if ($details): ?><div class="upcoming-tab__text rte"><?php echo wp_kses_post($details); ?></div><?php endif; ?>
