@@ -113,6 +113,12 @@
 }
 
 @media (max-width: 767.98px) {
+  .section.weekly_craft > .container-lg {
+    width: 100%;
+    max-width: none;
+    padding-inline: 0;
+  }
+
   .craft-content-group {
     gap: 64px;
   }
@@ -121,9 +127,21 @@
     margin-block: 0;
   }
 
+  /* Match the desktop selectors' specificity so their negative margins do
+     not leak into the mobile layout. */
+  .craft-content-group > .section.weekly_craft,
+  .craft-content-group > .section.weekly_craft_featured,
+  .craft-content-group > .section.werte_desktop {
+    margin-block: 0;
+  }
+
   .craft-content-group > .section.weekly_craft,
   .craft-content-group > .section.community_overview {
     padding-block: 0 !important;
+  }
+
+  .craft-content-group > .section.weekly_craft {
+    margin-top: 64px;
   }
 
   .craft-detail-content-group,

@@ -531,28 +531,19 @@
   }
 }
 
-@media (max-width: 575.98px) {
+@media (max-width: 767.98px) {
   .weekly-craft {
     position: relative;
     isolation: isolate;
+    width: 100%;
+    height: 492px;
     min-height: 492px;
     padding: 48px 32px;
     gap: 24px;
-    background-image: none;
+    background-image: url("../images/weekly-craft-mobile-ellipse-portrait.png");
+    background-position: center 10px;
+    background-size: 347px 473px;
     color: #f3f3f3;
-  }
-
-  .weekly-craft::before {
-    content: "";
-    position: absolute;
-    z-index: -1;
-    top: 85px;
-    left: 50%;
-    width: 447px;
-    height: 321px;
-    background: url("../images/weekly-craft-mobile-ellipse.png") center / 473px 347px no-repeat;
-    transform: translateX(-50%) rotate(-90deg);
-    pointer-events: none;
   }
 
   .weekly-craft__title-desktop {
@@ -1138,7 +1129,7 @@
 
 @media (max-width: 575.98px) {
   .hero-image {
-    min-height: 380px;
+    min-height: 433px;
     padding: 64px 16px;
   }
 

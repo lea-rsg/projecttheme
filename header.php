@@ -29,6 +29,20 @@
           <span></span>
           <span></span>
           <span></span>
+          <img
+            class="menu-toggle-icon-graphic"
+            src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/header/menu-icon-mobile.svg' ); ?>"
+            alt=""
+            width="37"
+            height="28"
+          >
+          <img
+            class="menu-toggle-close-graphic"
+            src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/header/menu-close-mobile.svg' ); ?>"
+            alt=""
+            width="30"
+            height="30"
+          >
         </span>
       </button>
       <div class="main-navigation-inner">
@@ -92,6 +106,13 @@
             height="32"
             loading="lazy"
             decoding="async"
+          >
+          <img
+            class="social-icon-mobile"
+            src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/header/instagram-mobile.svg' ); ?>"
+            alt=""
+            width="48"
+            height="48"
           >
         </a>
       </div>

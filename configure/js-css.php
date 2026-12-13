@@ -9,14 +9,18 @@ function projecttheme_enqueue_assets() {
 
 	$bootstrap_css = $theme_path . '/assets/css/bootstrap.min.css';
 	$bootstrap_js  = $theme_path . '/assets/js/bootstrap.bundle.min.js';
-	$theme_css     = $theme_path . '/assets/css/theme.css';
 	$theme_js      = $theme_path . '/assets/js/main.js';
-	$theme_styles  = glob( $theme_path . '/assets/css/*.css' );
-	$theme_version = $theme_css && file_exists( $theme_css ) ? filemtime( $theme_css ) : null;
-
-	if ( $theme_styles ) {
-		$theme_version = max( array_map( 'filemtime', $theme_styles ) );
-	}
+	$theme_css_files = array(
+		'constants.css',
+		'base.css',
+		'typography.css',
+		'header.css',
+		'menu.css',
+		'footer.css',
+		'forms.css',
+		'components.css',
+		'pages.css',
+	);
 
 	wp_enqueue_style(
 		'projecttheme-bootstrap-style',
@@ -25,12 +29,20 @@ function projecttheme_enqueue_assets() {
 		file_exists( $bootstrap_css ) ? filemtime( $bootstrap_css ) : null
 	);
 
-	wp_enqueue_style(
-		'projecttheme-theme',
-		$theme_uri . '/assets/css/theme.css',
-		array( 'projecttheme-bootstrap-style' ),
-		$theme_version
-	);
+	$previous_style = 'projecttheme-bootstrap-style';
+	foreach ( $theme_css_files as $css_file ) {
+		$css_path = $theme_path . '/assets/css/' . $css_file;
+		$handle   = 'projecttheme-' . str_replace( '.css', '', $css_file );
+
+		wp_enqueue_style(
+			$handle,
+			$theme_uri . '/assets/css/' . $css_file,
+			array( $previous_style ),
+			file_exists( $css_path ) ? filemtime( $css_path ) : null
+		);
+
+		$previous_style = $handle;
+	}
 
 	wp_enqueue_script(
 		'projecttheme-bootstrap-script',

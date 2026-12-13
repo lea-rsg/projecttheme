@@ -87,16 +87,22 @@
 
 @media (max-width: 767px) {
   #masthead {
-    min-height: 80px;
-    padding: 0.75rem 1rem;
+    height: 98px;
+    min-height: 98px;
+    padding: 24px 24px 16px;
+  }
+
+  #masthead .site-branding {
+    margin-left: 9px;
   }
 
   .site-logo {
-    width: 40px;
+    width: 39px;
+    height: 58px;
   }
 
   #masthead .site-branding > a {
-    width: 40px;
-    height: 59px;
+    width: 39px;
+    height: 58px;
   }
 }
