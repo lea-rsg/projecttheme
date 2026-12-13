@@ -104,14 +104,50 @@ footer .footer-content {
 
 @media (max-width: 767px) {
   footer .footer-content {
-    flex-direction: column;
-    gap: 24px;
-    padding: 24px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0;
+    padding: 16px 32px 24px;
+  }
+
+  .footer-logo {
+    flex-basis: 39px;
+    width: 39px;
+    height: 58px;
+  }
+
+  .footer-logo__icon {
+    width: 39px;
+    height: 58px;
+  }
+
+  .footer-navigation {
+    display: contents;
   }
 
   .footer-menu {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 12px 24px;
+    flex-wrap: nowrap;
+    display: contents;
+  }
+
+  .footer-menu li {
+    flex: 0 0 auto;
+  }
+
+  .footer-menu a {
+    display: block;
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  .footer-instagram,
+  .footer-instagram__icon {
+    width: 24px;
+    height: 24px;
+  }
+
+  .footer-instagram {
+    flex-basis: 24px;
   }
 }
