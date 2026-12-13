@@ -1153,6 +1153,40 @@
   }
 }
 
+@media (max-width: 767.98px) {
+  .hero-image {
+    box-sizing: border-box;
+    min-height: 456px;
+    flex-direction: column;
+    gap: 32px;
+    padding: 96px 24px;
+    margin-bottom: 0;
+    border-bottom: 23px dashed var(--theme-color-primary);
+  }
+
+  .hero-image::after {
+    display: none;
+  }
+
+  .hero-image__content {
+    width: 100%;
+  }
+
+  .hero-image__title {
+    font-size: 32px;
+  }
+
+  .hero-image__subtitle {
+    max-width: none;
+    font-size: 24px;
+  }
+
+  .hero-image__button {
+    margin-top: 0;
+    padding-inline: 21px;
+  }
+}
+
 /*** Craft detail ***/
 
 .craft-detail {
