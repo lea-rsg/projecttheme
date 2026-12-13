@@ -113,6 +113,19 @@
 }
 
 @media (max-width: 767.98px) {
+  .craft-content-group {
+    gap: 64px;
+  }
+
+  .craft-content-group > .section {
+    margin-block: 0;
+  }
+
+  .craft-content-group > .section.weekly_craft,
+  .craft-content-group > .section.community_overview {
+    padding-block: 0 !important;
+  }
+
   .craft-detail-content-group,
   .upcoming-content-group,
   .picture-content-group,
@@ -121,19 +134,19 @@
   }
 
   .craft-detail-content-group {
-    gap: 32px;
+    gap: 64px;
     padding: 48px 16px 64px;
   }
 
   .upcoming-content-group {
-    gap: 24px;
+    gap: 64px;
     padding-top: 48px;
     padding-bottom: 96px;
     padding-inline: 0;
   }
 
   .picture-content-group {
-    gap: 16px;
+    gap: 64px;
     padding-top: 64px;
     padding-bottom: 96px;
   }
@@ -144,8 +157,13 @@
   }
 
   .mission-content-group {
-    gap: 52px;
+    gap: 64px;
     padding-top: 28px;
     padding-bottom: 64px;
   }
+
+  .section {
+    padding-block: 32px !important;
+  }
+
 }

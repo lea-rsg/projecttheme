@@ -24,7 +24,10 @@ if ($bg_id) {
 
 <div class="weekly-craft" style="--weekly-craft-bg: url('<?php echo esc_url($bg_url); ?>');">
   <?php if ($title): ?>
-    <h2 class="weekly-craft__title"><?php echo esc_html($title); ?></h2>
+    <h2 class="weekly-craft__title">
+      <span class="weekly-craft__title-desktop"><?php echo esc_html($title); ?></span>
+      <span class="weekly-craft__title-mobile"><?php echo implode('<br>', array_map('esc_html', preg_split('/\s+/', trim($title)))); ?></span>
+    </h2>
   <?php endif; ?>
 
   <?php if ($text): ?>
